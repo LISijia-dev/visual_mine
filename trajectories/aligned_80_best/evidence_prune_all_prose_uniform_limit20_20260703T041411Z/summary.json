@@ -1,0 +1,75 @@
+{
+  "vsp": {
+    "total": 20,
+    "score": 0.45,
+    "avg_tool_calls": 2.55,
+    "avg_summary_tool_calls": 1.0,
+    "summary_kl_pruning_enabled": false,
+    "summary_mode": "visual_state",
+    "visual_state_pruning_enabled": true,
+    "evidence_only_pruning_enabled": true,
+    "evidence_recheck_enabled": true,
+    "avg_pruned_reasoning_tokens_est": 1653.5,
+    "avg_reasoning_tokens_before_prune_est": 2093.8,
+    "avg_pruned_reasoning_fraction_est": 0.7897124844779826,
+    "by_category": {
+      "navigation": 0.45
+    },
+    "raw_path": "scripts/logs/evidence_prune_all_prose_uniform_limit20_20260703T041411Z/vsp.jsonl"
+  },
+  "jigsaw_blink": {
+    "total": 20,
+    "score": 0.7,
+    "avg_tool_calls": 3.35,
+    "avg_summary_tool_calls": 0.9,
+    "summary_kl_pruning_enabled": false,
+    "summary_mode": "visual_state",
+    "visual_state_pruning_enabled": true,
+    "evidence_only_pruning_enabled": true,
+    "evidence_recheck_enabled": true,
+    "avg_pruned_reasoning_tokens_est": 849.0,
+    "avg_reasoning_tokens_before_prune_est": 1093.15,
+    "avg_pruned_reasoning_fraction_est": 0.7766546219640489,
+    "by_category": {
+      "jigsaw": 0.7
+    },
+    "raw_path": "scripts/logs/evidence_prune_all_prose_uniform_limit20_20260703T041411Z/jigsaw_blink.jsonl"
+  },
+  "vstar": {
+    "total": 20,
+    "score": 0.1,
+    "avg_tool_calls": 1.55,
+    "avg_summary_tool_calls": 0.95,
+    "summary_kl_pruning_enabled": false,
+    "summary_mode": "visual_state",
+    "visual_state_pruning_enabled": true,
+    "evidence_only_pruning_enabled": true,
+    "evidence_recheck_enabled": true,
+    "avg_pruned_reasoning_tokens_est": 540.8,
+    "avg_reasoning_tokens_before_prune_est": 684.4,
+    "avg_pruned_reasoning_fraction_est": 0.7901811805961426,
+    "by_category": {
+      "direct_attributes": 0.1
+    },
+    "raw_path": "scripts/logs/evidence_prune_all_prose_uniform_limit20_20260703T041411Z/vstar.jsonl"
+  },
+  "hrbench": {
+    "total": 20,
+    "score": 0.7,
+    "avg_tool_calls": 3.1,
+    "avg_summary_tool_calls": 1.0,
+    "summary_kl_pruning_enabled": false,
+    "summary_mode": "visual_state",
+    "visual_state_pruning_enabled": true,
+    "evidence_only_pruning_enabled": true,
+    "evidence_recheck_enabled": true,
+    "avg_pruned_reasoning_tokens_est": 541.95,
+    "avg_reasoning_tokens_before_prune_est": 748.2,
+    "avg_pruned_reasoning_fraction_est": 0.7243384121892542,
+    "by_category": {
+      "cross": 0.75,
+      "single": 0.6875
+    },
+    "raw_path": "scripts/logs/evidence_prune_all_prose_uniform_limit20_20260703T041411Z/hrbench.jsonl"
+  }
+}

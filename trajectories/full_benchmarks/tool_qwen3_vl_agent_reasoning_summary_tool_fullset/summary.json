@@ -1,0 +1,13 @@
+{
+  "vspo": {
+    "total": 1670,
+    "score": 0.281437125748503,
+    "avg_tool_calls": 1.7922155688622754,
+    "avg_summary_tool_calls": 1.0634730538922155,
+    "by_category": {
+      "navigation": 0.12111111111111111,
+      "verify": 0.4688311688311688
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_tool_fullset/vspo.jsonl"
+  }
+}

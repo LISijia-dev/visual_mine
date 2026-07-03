@@ -1,0 +1,118 @@
+{
+  "vspo": {
+    "total": 1670,
+    "score": 0.29101796407185626,
+    "avg_tool_calls": 2.076646706586826,
+    "avg_summary_tool_calls": 1.0389221556886228,
+    "summary_kl_pruning_enabled": true,
+    "avg_pruned_reasoning_tokens_est": 310.7245508982036,
+    "avg_reasoning_tokens_before_prune_est": 2904.694610778443,
+    "avg_pruned_reasoning_fraction_est": 0.10697322525583199,
+    "by_category": {
+      "navigation": 0.11444444444444445,
+      "verify": 0.4974025974025974
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/vspo.jsonl"
+  },
+  "vsp": {
+    "total": 1100,
+    "score": 0.32545454545454544,
+    "avg_tool_calls": 2.060909090909091,
+    "avg_summary_tool_calls": 1.0709090909090908,
+    "summary_kl_pruning_enabled": true,
+    "avg_pruned_reasoning_tokens_est": 431.06,
+    "avg_reasoning_tokens_before_prune_est": 2758.2227272727273,
+    "avg_pruned_reasoning_fraction_est": 0.15628179542491955,
+    "by_category": {
+      "navigation": 0.19,
+      "verify": 0.488
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/vsp.jsonl"
+  },
+  "jigsaw_coco": {
+    "total": 1000,
+    "score": 0.468,
+    "avg_tool_calls": 3.861,
+    "avg_summary_tool_calls": 1.061,
+    "summary_kl_pruning_enabled": true,
+    "avg_pruned_reasoning_tokens_est": 240.554,
+    "avg_reasoning_tokens_before_prune_est": 1192.804,
+    "avg_pruned_reasoning_fraction_est": 0.201671020553251,
+    "by_category": {
+      "jigsaw": 0.468
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/jigsaw_coco.jsonl"
+  },
+  "jigsaw_blink": {
+    "total": 150,
+    "score": 0.58,
+    "avg_tool_calls": 3.7,
+    "avg_summary_tool_calls": 1.06,
+    "summary_kl_pruning_enabled": true,
+    "avg_pruned_reasoning_tokens_est": 290.36,
+    "avg_reasoning_tokens_before_prune_est": 1554.84,
+    "avg_pruned_reasoning_fraction_est": 0.1867459031154331,
+    "by_category": {
+      "jigsaw": 0.58
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/jigsaw_blink.jsonl"
+  },
+  "web_guichat": {
+    "total": 962,
+    "score": 0.0,
+    "avg_tool_calls": 0.3970893970893971,
+    "avg_summary_tool_calls": 1.021829521829522,
+    "summary_kl_pruning_enabled": true,
+    "avg_pruned_reasoning_tokens_est": 17.592515592515593,
+    "avg_reasoning_tokens_before_prune_est": 734.2422037422037,
+    "avg_pruned_reasoning_fraction_est": 0.02396009859260612,
+    "by_category": {
+      "anls": 0.0
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/web_guichat.jsonl"
+  },
+  "webquest": {
+    "total": 542,
+    "score": 0.006918819188191882,
+    "avg_tool_calls": 0.6328413284132841,
+    "avg_summary_tool_calls": 1.0166051660516606,
+    "summary_kl_pruning_enabled": true,
+    "avg_pruned_reasoning_tokens_est": 17.874538745387454,
+    "avg_reasoning_tokens_before_prune_est": 578.9760147601476,
+    "avg_pruned_reasoning_fraction_est": 0.030872675706250696,
+    "by_category": {
+      "anls": 0.006918819188191882
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/webquest.jsonl"
+  },
+  "vstar": {
+    "total": 191,
+    "score": 0.31413612565445026,
+    "avg_tool_calls": 1.5078534031413613,
+    "avg_summary_tool_calls": 1.0104712041884816,
+    "summary_kl_pruning_enabled": true,
+    "avg_pruned_reasoning_tokens_est": 3.193717277486911,
+    "avg_reasoning_tokens_before_prune_est": 1014.7905759162304,
+    "avg_pruned_reasoning_fraction_est": 0.003147168837869212,
+    "by_category": {
+      "direct_attributes": 0.21739130434782608,
+      "relative_position": 0.4605263157894737
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/vstar.jsonl"
+  },
+  "hrbench": {
+    "total": 800,
+    "score": 0.3125,
+    "avg_tool_calls": 1.65,
+    "avg_summary_tool_calls": 1.04125,
+    "summary_kl_pruning_enabled": true,
+    "avg_pruned_reasoning_tokens_est": 13.94375,
+    "avg_reasoning_tokens_before_prune_est": 759.66875,
+    "avg_pruned_reasoning_fraction_est": 0.01835503961430558,
+    "by_category": {
+      "cross": 0.2125,
+      "single": 0.4125
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/hrbench.jsonl"
+  }
+}

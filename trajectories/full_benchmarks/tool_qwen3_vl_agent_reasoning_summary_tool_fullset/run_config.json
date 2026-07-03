@@ -1,0 +1,45 @@
+{
+  "base_url": "http://10.100.20.37:8006/v1",
+  "model": "qwen3-vl-8b",
+  "tasks": "vspo,vsp,jigsaw_coco,jigsaw_blink,web_guichat,webquest,vstar,hrbench",
+  "tools": [
+    "Point",
+    "Draw2DPath",
+    "AStarWithPixelCoordinate",
+    "DetectBlackArea",
+    "InsertImage",
+    "OCR",
+    "Crop",
+    "summarize_the_task"
+  ],
+  "available_tools": [
+    "Point",
+    "Draw2DPath",
+    "AStarWithPixelCoordinate",
+    "DetectBlackArea",
+    "InsertImage",
+    "OCR",
+    "Crop",
+    "summarize_the_task"
+  ],
+  "missing_tools": [],
+  "tool_backends": {
+    "Point": "model_fallback",
+    "Draw2DPath": "offline_worker",
+    "AStarWithPixelCoordinate": "offline_worker",
+    "DetectBlackArea": "offline_worker",
+    "InsertImage": "offline_worker",
+    "OCR": "model_fallback",
+    "Crop": "local_python",
+    "summarize_the_task": "local_python"
+  },
+  "controller_addr": null,
+  "allow_model_tool_fallback": true,
+  "require_all_tools": false,
+  "max_rounds": 8,
+  "min_tool_calls": 1,
+  "max_format_retries": 2,
+  "summary_retry_attempts": 0,
+  "require_visible_reasoning": true,
+  "note": "Direct model-driven tool loop; AdaReasoner algorithm is bypassed."
+}

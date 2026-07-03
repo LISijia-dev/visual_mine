@@ -1,0 +1,1572 @@
+{
+  "root": "scripts/logs/evidence_prune_all_prose_uniform_limit20_20260703T041411Z",
+  "by_task": {
+    "vsp": {
+      "n": 20,
+      "prune_all": 0.45,
+      "prune_all_n": 20,
+      "uniform_v3": 0.5,
+      "uniform_v3_n": 20,
+      "uniform_v1": 0.5,
+      "uniform_v1_n": 20,
+      "summary_no_prune": 0.25,
+      "summary_no_prune_n": 20,
+      "original_tool": 0.35,
+      "original_tool_n": 20,
+      "avg_tools": 2.55,
+      "avg_summaries": 1.0,
+      "avg_post_summary_tools": 1.55,
+      "avg_issues": 1.5,
+      "avg_blocked_repeats": 0.65,
+      "prune_fraction": 0.7897124844779826,
+      "postprocess_changed_n": 0
+    },
+    "jigsaw_blink": {
+      "n": 20,
+      "prune_all": 0.7,
+      "prune_all_n": 20,
+      "uniform_v3": 0.65,
+      "uniform_v3_n": 20,
+      "uniform_v1": 0.7,
+      "uniform_v1_n": 20,
+      "summary_no_prune": 0.25,
+      "summary_no_prune_n": 20,
+      "original_tool": 0.65,
+      "original_tool_n": 20,
+      "avg_tools": 3.35,
+      "avg_summaries": 0.9,
+      "avg_post_summary_tools": 2.45,
+      "avg_issues": 2.5,
+      "avg_blocked_repeats": 0.5,
+      "prune_fraction": 0.7766546219640489,
+      "postprocess_changed_n": 2
+    },
+    "vstar": {
+      "n": 20,
+      "prune_all": 0.1,
+      "prune_all_n": 20,
+      "uniform_v3": 0.1,
+      "uniform_v3_n": 20,
+      "uniform_v1": 0.1,
+      "uniform_v1_n": 20,
+      "summary_no_prune": 0.2,
+      "summary_no_prune_n": 20,
+      "original_tool": 0.9,
+      "original_tool_n": 20,
+      "avg_tools": 1.55,
+      "avg_summaries": 0.95,
+      "avg_post_summary_tools": 0.7,
+      "avg_issues": 0.75,
+      "avg_blocked_repeats": 0.05,
+      "prune_fraction": 0.7901811805961426,
+      "postprocess_changed_n": 1
+    },
+    "hrbench": {
+      "n": 20,
+      "prune_all": 0.7,
+      "prune_all_n": 20,
+      "uniform_v3": 0.6,
+      "uniform_v3_n": 20,
+      "uniform_v1": 0.55,
+      "uniform_v1_n": 20,
+      "summary_no_prune": 0.6,
+      "summary_no_prune_n": 20,
+      "original_tool": 0.95,
+      "original_tool_n": 20,
+      "avg_tools": 3.1,
+      "avg_summaries": 1.0,
+      "avg_post_summary_tools": 2.1,
+      "avg_issues": 1.8,
+      "avg_blocked_repeats": 0.7,
+      "prune_fraction": 0.7243384121892542,
+      "postprocess_changed_n": 0
+    }
+  },
+  "overall": {
+    "prune_all": 0.4875,
+    "prune_all_n": 80,
+    "uniform_v3": 0.4625,
+    "uniform_v3_n": 80,
+    "uniform_v1": 0.4625,
+    "uniform_v1_n": 80,
+    "summary_no_prune": 0.325,
+    "summary_no_prune_n": 80,
+    "original_tool": 0.7125,
+    "original_tool_n": 80,
+    "n": 80,
+    "prune_fraction": 0.7761037330475912,
+    "avg_tool_calls": 2.6375,
+    "avg_summary_calls": 0.9625,
+    "avg_post_summary_tools": 1.7,
+    "avg_issues": 1.6375,
+    "avg_blocked_repeats": 0.475,
+    "recovered_vs_v3": 7,
+    "lost_vs_v3": 5,
+    "recovered_vs_summary": 21,
+    "lost_vs_summary": 8
+  },
+  "examples": {
+    "recovered_vs_v3": [
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_1",
+        "prune_all_score": 1.0,
+        "v3_score": 0.0,
+        "summary_score": 1.0,
+        "original_score": 0.0,
+        "prediction": "U,R,U,R",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 4,
+        "summary_calls": 1,
+        "post_summary_tools": 3,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                250,
+                750
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'center of the image' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          },
+          {
+            "round": 7,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                128,
+                192
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'center of the image' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          },
+          {
+            "round": 9,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_1",
+              "bbox": [
+                128,
+                192,
+                192,
+                256
+              ],
+              "image": "img_1",
+              "coordinates": [
+                128,
+                192,
+                192,
+                256
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          }
+        ],
+        "blocked_repeated": 2,
+        "pruned_tokens": 3053,
+        "before_tokens": 3337
+      },
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_26",
+        "prune_all_score": 1.0,
+        "v3_score": 0.0,
+        "summary_score": 0.0,
+        "original_score": 0.0,
+        "prediction": "U,L,L,D,R,R",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 1,
+        "summary_calls": 1,
+        "post_summary_tools": 0,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "description": "Identify the start, goal, and holes in the maze.",
+              "image": "img_1"
+            },
+            "issue": "Point failed or returned an error.",
+            "forced_recheck_tool": null
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 5219,
+        "before_tokens": 5219
+      },
+      {
+        "task": "jigsaw_blink",
+        "idx": "val_Jigsaw_13",
+        "prune_all_score": 1.0,
+        "v3_score": 0.0,
+        "summary_score": 0.0,
+        "original_score": 0.0,
+        "prediction": "\\boxed{B}",
+        "gold": "B",
+        "tool_calls": 4,
+        "summary_calls": 1,
+        "post_summary_tools": 3,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_1",
+              "bbox": [
+                400,
+                0,
+                600,
+                600
+              ],
+              "image": "img_1",
+              "coordinates": [
+                400,
+                0,
+                600,
+                600
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          },
+          {
+            "round": 5,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                400,
+                0
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'center of the image' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          },
+          {
+            "round": 6,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_2",
+              "bbox": [
+                0,
+                0,
+                400,
+                220
+              ],
+              "image": "img_2",
+              "coordinates": [
+                0,
+                0,
+                400,
+                220
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 839,
+        "before_tokens": 1139
+      },
+      {
+        "task": "jigsaw_blink",
+        "idx": "val_Jigsaw_15",
+        "prune_all_score": 1.0,
+        "v3_score": 0.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "\\boxed{B}",
+        "gold": "B",
+        "tool_calls": 4,
+        "summary_calls": 1,
+        "post_summary_tools": 3,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_1",
+              "bbox": [
+                0,
+                500,
+                1000,
+                700
+              ],
+              "image": "img_1",
+              "coordinates": [
+                0,
+                500,
+                1000,
+                700
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          },
+          {
+            "round": 5,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                500,
+                700
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'center of the image' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          },
+          {
+            "round": 6,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_2",
+              "bbox": [
+                0,
+                0,
+                400,
+                166
+              ],
+              "image": "img_2",
+              "coordinates": [
+                0,
+                0,
+                400,
+                166
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 932,
+        "before_tokens": 1241
+      },
+      {
+        "task": "hrbench",
+        "idx": "hrbench_6",
+        "prune_all_score": 1.0,
+        "v3_score": 0.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "C",
+        "gold": "C",
+        "tool_calls": 1,
+        "summary_calls": 1,
+        "post_summary_tools": 0,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                580,
+                540
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'center of the woman's face' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 1303,
+        "before_tokens": 1304
+      },
+      {
+        "task": "hrbench",
+        "idx": "hrbench_15",
+        "prune_all_score": 1.0,
+        "v3_score": 0.0,
+        "summary_score": 1.0,
+        "original_score": 1.0,
+        "prediction": "D",
+        "gold": "D",
+        "tool_calls": 2,
+        "summary_calls": 1,
+        "post_summary_tools": 1,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "OCR",
+            "parameters": {
+              "image_id": "img_1",
+              "image": "img_1"
+            },
+            "issue": "OCR returned no readable text.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 281,
+        "before_tokens": 511
+      },
+      {
+        "task": "hrbench",
+        "idx": "hrbench_16",
+        "prune_all_score": 1.0,
+        "v3_score": 0.0,
+        "summary_score": 1.0,
+        "original_score": 1.0,
+        "prediction": "A",
+        "gold": "A",
+        "tool_calls": 3,
+        "summary_calls": 1,
+        "post_summary_tools": 2,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "OCR",
+            "parameters": {
+              "image_id": "img_1",
+              "image": "img_1"
+            },
+            "issue": "OCR returned no readable text.",
+            "forced_recheck_tool": "Crop"
+          },
+          {
+            "round": 6,
+            "tool": "OCR",
+            "parameters": {
+              "image_id": "img_2",
+              "image": "img_2"
+            },
+            "issue": "OCR returned no readable text.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 1,
+        "pruned_tokens": 283,
+        "before_tokens": 482
+      }
+    ],
+    "lost_vs_v3": [
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_17",
+        "prune_all_score": 0.0,
+        "v3_score": 1.0,
+        "summary_score": 0.0,
+        "original_score": 0.0,
+        "prediction": "D,D,D",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 3,
+        "summary_calls": 1,
+        "post_summary_tools": 2,
+        "issues": [
+          {
+            "round": 2,
+            "tool": "AStarWithPixelCoordinate",
+            "parameters": {
+              "image_id": "img_1",
+              "image": "img_1"
+            },
+            "issue": "AStarWithPixelCoordinate failed or returned an error.",
+            "forced_recheck_tool": null
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 725,
+        "before_tokens": 1031
+      },
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_21",
+        "prune_all_score": 0.0,
+        "v3_score": 1.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "D,R",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 1,
+        "summary_calls": 1,
+        "post_summary_tools": 0,
+        "issues": [
+          {
+            "round": 2,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "description": "Identify the start position (elf) and goal position (gift box) coordinates.",
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'elf at top center, gift box at bottom right.' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 731,
+        "before_tokens": 818
+      },
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_25",
+        "prune_all_score": 0.0,
+        "v3_score": 1.0,
+        "summary_score": 0.0,
+        "original_score": 0.0,
+        "prediction": "U,L,D,R",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 5,
+        "summary_calls": 1,
+        "post_summary_tools": 4,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                3,
+                3
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'center of the image' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          },
+          {
+            "round": 6,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_1",
+              "bbox": [
+                128,
+                128,
+                256,
+                256
+              ],
+              "image": "img_1",
+              "coordinates": [
+                128,
+                128,
+                256,
+                256
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          },
+          {
+            "round": 8,
+            "tool": "AStarWithPixelCoordinate",
+            "parameters": {
+              "image_id": "img_2",
+              "start": [
+                64,
+                64
+              ],
+              "goal": [
+                64,
+                128
+              ],
+              "image": "img_2"
+            },
+            "issue": "AStarWithPixelCoordinate failed or returned an error.",
+            "forced_recheck_tool": null
+          }
+        ],
+        "blocked_repeated": 1,
+        "pruned_tokens": 744,
+        "before_tokens": 1061
+      },
+      {
+        "task": "jigsaw_blink",
+        "idx": "val_Jigsaw_12",
+        "prune_all_score": 0.0,
+        "v3_score": 1.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "\\boxed{B}",
+        "gold": "A",
+        "tool_calls": 4,
+        "summary_calls": 1,
+        "post_summary_tools": 3,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_1",
+              "bbox": [
+                400,
+                400,
+                800,
+                800
+              ],
+              "image": "img_1",
+              "coordinates": [
+                400,
+                400,
+                800,
+                800
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          },
+          {
+            "round": 5,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                400,
+                400
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'center of the image' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          },
+          {
+            "round": 7,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_1",
+              "bbox": [
+                200,
+                200,
+                400,
+                400
+              ],
+              "image": "img_1",
+              "coordinates": [
+                200,
+                200,
+                400,
+                400
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          },
+          {
+            "round": 8,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_2",
+              "point": [
+                200,
+                200
+              ],
+              "image": "img_2"
+            },
+            "issue": "Point appears to identify 'center of the brown jacket' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 2,
+        "pruned_tokens": 600,
+        "before_tokens": 974
+      },
+      {
+        "task": "hrbench",
+        "idx": "hrbench_0",
+        "prune_all_score": 0.0,
+        "v3_score": 1.0,
+        "summary_score": 1.0,
+        "original_score": 0.0,
+        "prediction": "B",
+        "gold": "A",
+        "tool_calls": 4,
+        "summary_calls": 1,
+        "post_summary_tools": 3,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "OCR",
+            "parameters": {
+              "image_id": "img_1",
+              "bbox": [
+                333,
+                260,
+                466,
+                310
+              ],
+              "image": "img_1",
+              "coordinates": [
+                333,
+                260,
+                466,
+                310
+              ]
+            },
+            "issue": "OCR returned no readable text.",
+            "forced_recheck_tool": "Crop"
+          },
+          {
+            "round": 5,
+            "tool": "OCR",
+            "parameters": {
+              "image_id": "img_2",
+              "image": "img_2"
+            },
+            "issue": "OCR returned no readable text.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 283,
+        "before_tokens": 750
+      }
+    ],
+    "recovered_vs_summary": [
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_11",
+        "prune_all_score": 1.0,
+        "v3_score": 1.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "R,D,R,D",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 4,
+        "summary_calls": 1,
+        "post_summary_tools": 3,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                3,
+                3
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'top-left corner of the image' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          },
+          {
+            "round": 6,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_1",
+              "bbox": [
+                128,
+                128,
+                256,
+                256
+              ],
+              "image": "img_1",
+              "coordinates": [
+                128,
+                128,
+                256,
+                256
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          },
+          {
+            "round": 7,
+            "tool": "AStarWithPixelCoordinate",
+            "parameters": {
+              "image_id": "img_1",
+              "start": [
+                64,
+                64
+              ],
+              "goal": [
+                192,
+                192
+              ],
+              "obstacles": [
+                [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                [
+                  192,
+                  0,
+                  256,
+                  64
+                ],
+                [
+                  0,
+                  192,
+                  64,
+                  256
+                ],
+                [
+                  192,
+                  192,
+                  256,
+                  256
+                ]
+              ],
+              "grid_size": 64,
+              "image": "img_1"
+            },
+            "issue": "AStarWithPixelCoordinate failed or returned an error.",
+            "forced_recheck_tool": null
+          },
+          {
+            "round": 8,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                128,
+                128
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'top-left corner of the image' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 2,
+        "pruned_tokens": 694,
+        "before_tokens": 983
+      },
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_15",
+        "prune_all_score": 1.0,
+        "v3_score": 1.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "\\boxed{R,D,R,D}",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 2,
+        "summary_calls": 1,
+        "post_summary_tools": 1,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                150,
+                300
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'bottom-right corner pixel' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          },
+          {
+            "round": 6,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_1",
+              "bbox": [
+                191,
+                191,
+                383,
+                383
+              ],
+              "image": "img_1",
+              "coordinates": [
+                191,
+                191,
+                383,
+                383
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          }
+        ],
+        "blocked_repeated": 1,
+        "pruned_tokens": 3495,
+        "before_tokens": 8578
+      },
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_16",
+        "prune_all_score": 1.0,
+        "v3_score": 1.0,
+        "summary_score": 0.0,
+        "original_score": 0.0,
+        "prediction": "U,L,L,U,L",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 1,
+        "summary_calls": 1,
+        "post_summary_tools": 0,
+        "issues": [],
+        "blocked_repeated": 0,
+        "pruned_tokens": 1876,
+        "before_tokens": 1876
+      },
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_18",
+        "prune_all_score": 1.0,
+        "v3_score": 1.0,
+        "summary_score": 0.0,
+        "original_score": 0.0,
+        "prediction": "U,R,U,R,U,R",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 1,
+        "summary_calls": 1,
+        "post_summary_tools": 0,
+        "issues": [],
+        "blocked_repeated": 0,
+        "pruned_tokens": 687,
+        "before_tokens": 802
+      },
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_19",
+        "prune_all_score": 1.0,
+        "v3_score": 1.0,
+        "summary_score": 0.0,
+        "original_score": 0.0,
+        "prediction": "R,D,R,D",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 3,
+        "summary_calls": 1,
+        "post_summary_tools": 2,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                1,
+                1
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'center of the gift box' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 1,
+        "pruned_tokens": 503,
+        "before_tokens": 702
+      },
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_24",
+        "prune_all_score": 1.0,
+        "v3_score": 1.0,
+        "summary_score": 0.0,
+        "original_score": 0.0,
+        "prediction": "U",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 3,
+        "summary_calls": 1,
+        "post_summary_tools": 2,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "description": "Identify the start position (the character with the green hat).",
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'the character with the green hat is located at the center of the image.' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          },
+          {
+            "round": 7,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_1",
+              "bbox": [
+                128,
+                128,
+                256,
+                256
+              ],
+              "image": "img_1",
+              "coordinates": [
+                128,
+                128,
+                256,
+                256
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          },
+          {
+            "round": 8,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                128,
+                128
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'top-left corner of the image.' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 1,
+        "pruned_tokens": 901,
+        "before_tokens": 1285
+      },
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_26",
+        "prune_all_score": 1.0,
+        "v3_score": 0.0,
+        "summary_score": 0.0,
+        "original_score": 0.0,
+        "prediction": "U,L,L,D,R,R",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 1,
+        "summary_calls": 1,
+        "post_summary_tools": 0,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "description": "Identify the start, goal, and holes in the maze.",
+              "image": "img_1"
+            },
+            "issue": "Point failed or returned an error.",
+            "forced_recheck_tool": null
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 5219,
+        "before_tokens": 5219
+      },
+      {
+        "task": "jigsaw_blink",
+        "idx": "val_Jigsaw_1",
+        "prune_all_score": 1.0,
+        "v3_score": 1.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "B",
+        "gold": "B",
+        "tool_calls": 4,
+        "summary_calls": 1,
+        "post_summary_tools": 3,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_1",
+              "bbox": [
+                500,
+                0,
+                1000,
+                1000
+              ],
+              "image": "img_1",
+              "coordinates": [
+                500,
+                0,
+                1000,
+                1000
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 746,
+        "before_tokens": 882
+      },
+      {
+        "task": "jigsaw_blink",
+        "idx": "val_Jigsaw_4",
+        "prune_all_score": 1.0,
+        "v3_score": 1.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "\\boxed{A}",
+        "gold": "A",
+        "tool_calls": 1,
+        "summary_calls": 1,
+        "post_summary_tools": 0,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Point",
+            "parameters": {
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'center of the image' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 3312,
+        "before_tokens": 3321
+      },
+      {
+        "task": "jigsaw_blink",
+        "idx": "val_Jigsaw_8",
+        "prune_all_score": 1.0,
+        "v3_score": 1.0,
+        "summary_score": 0.0,
+        "original_score": 0.0,
+        "prediction": "A",
+        "gold": "A",
+        "tool_calls": 4,
+        "summary_calls": 1,
+        "post_summary_tools": 3,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_1",
+              "bbox": [
+                400,
+                0,
+                1000,
+                1000
+              ],
+              "image": "img_1",
+              "coordinates": [
+                400,
+                0,
+                1000,
+                1000
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 864,
+        "before_tokens": 1176
+      }
+    ],
+    "lost_vs_original": [
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_14",
+        "prune_all_score": 0.0,
+        "v3_score": 0.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "R,D,R,U",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 4,
+        "summary_calls": 1,
+        "post_summary_tools": 3,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                3,
+                2
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'top-left corner of the image' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          },
+          {
+            "round": 7,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                128,
+                128
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'top-left corner of the image' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          },
+          {
+            "round": 9,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_1",
+              "bbox": [
+                192,
+                192,
+                256,
+                256
+              ],
+              "image": "img_1",
+              "coordinates": [
+                192,
+                192,
+                256,
+                256
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          }
+        ],
+        "blocked_repeated": 2,
+        "pruned_tokens": 550,
+        "before_tokens": 773
+      },
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_20",
+        "prune_all_score": 0.0,
+        "v3_score": 0.0,
+        "summary_score": 1.0,
+        "original_score": 1.0,
+        "prediction": "\\boxed{U,U}",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 1,
+        "summary_calls": 1,
+        "post_summary_tools": 0,
+        "issues": [],
+        "blocked_repeated": 0,
+        "pruned_tokens": 430,
+        "before_tokens": 603
+      },
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_21",
+        "prune_all_score": 0.0,
+        "v3_score": 1.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "D,R",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 1,
+        "summary_calls": 1,
+        "post_summary_tools": 0,
+        "issues": [
+          {
+            "round": 2,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "description": "Identify the start position (elf) and goal position (gift box) coordinates.",
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'elf at top center, gift box at bottom right.' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 731,
+        "before_tokens": 818
+      },
+      {
+        "task": "vsp",
+        "idx": "vsp_task-main_level3_23",
+        "prune_all_score": 0.0,
+        "v3_score": 0.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "L,L",
+        "gold": "DYNAMIC_EVAL",
+        "tool_calls": 5,
+        "summary_calls": 1,
+        "post_summary_tools": 4,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "AStarWithPixelCoordinate",
+            "parameters": {
+              "image_id": "img_1",
+              "image": "img_1"
+            },
+            "issue": "AStarWithPixelCoordinate failed or returned an error.",
+            "forced_recheck_tool": null
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 791,
+        "before_tokens": 1202
+      },
+      {
+        "task": "jigsaw_blink",
+        "idx": "val_Jigsaw_12",
+        "prune_all_score": 0.0,
+        "v3_score": 1.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "\\boxed{B}",
+        "gold": "A",
+        "tool_calls": 4,
+        "summary_calls": 1,
+        "post_summary_tools": 3,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_1",
+              "bbox": [
+                400,
+                400,
+                800,
+                800
+              ],
+              "image": "img_1",
+              "coordinates": [
+                400,
+                400,
+                800,
+                800
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          },
+          {
+            "round": 5,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                400,
+                400
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'center of the image' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          },
+          {
+            "round": 7,
+            "tool": "Crop",
+            "parameters": {
+              "image_id": "img_1",
+              "bbox": [
+                200,
+                200,
+                400,
+                400
+              ],
+              "image": "img_1",
+              "coordinates": [
+                200,
+                200,
+                400,
+                400
+              ]
+            },
+            "issue": "Crop failed or returned an error.",
+            "forced_recheck_tool": null
+          },
+          {
+            "round": 8,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_2",
+              "point": [
+                200,
+                200
+              ],
+              "image": "img_2"
+            },
+            "issue": "Point appears to identify 'center of the brown jacket' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 2,
+        "pruned_tokens": 600,
+        "before_tokens": 974
+      },
+      {
+        "task": "jigsaw_blink",
+        "idx": "val_Jigsaw_18",
+        "prune_all_score": 0.0,
+        "v3_score": 0.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "OCR(image_id=\"img_3\")",
+        "gold": "A",
+        "tool_calls": 0,
+        "summary_calls": 0,
+        "post_summary_tools": 0,
+        "issues": [],
+        "blocked_repeated": 0,
+        "pruned_tokens": 0,
+        "before_tokens": 312
+      },
+      {
+        "task": "vstar",
+        "idx": "1",
+        "prune_all_score": 0.0,
+        "v3_score": 0.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "There is no visible dustpan in the image. The question is unanswerable based on the provided visual evidence.",
+        "gold": "C",
+        "tool_calls": 2,
+        "summary_calls": 1,
+        "post_summary_tools": 1,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                620,
+                650
+              ],
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'center of the storefront glass facade' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 271,
+        "before_tokens": 294
+      },
+      {
+        "task": "vstar",
+        "idx": "2",
+        "prune_all_score": 0.0,
+        "v3_score": 0.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "None",
+        "gold": "A",
+        "tool_calls": 2,
+        "summary_calls": 1,
+        "post_summary_tools": 1,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "OCR",
+            "parameters": {
+              "image_id": "img_1",
+              "image": "img_1"
+            },
+            "issue": "OCR returned no readable text.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 159,
+        "before_tokens": 272
+      },
+      {
+        "task": "vstar",
+        "idx": "3",
+        "prune_all_score": 0.0,
+        "v3_score": 0.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "D",
+        "gold": "B",
+        "tool_calls": 2,
+        "summary_calls": 1,
+        "post_summary_tools": 1,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Point",
+            "parameters": {
+              "image_id": "img_1",
+              "point": [
+                875,
+                520
+              ],
+              "description": "Pointing to the woman in the image.",
+              "image": "img_1"
+            },
+            "issue": "Point appears to identify 'the point is on a person walking on the path, likely the woman described.' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 259,
+        "before_tokens": 516
+      },
+      {
+        "task": "vstar",
+        "idx": "5",
+        "prune_all_score": 0.0,
+        "v3_score": 0.0,
+        "summary_score": 0.0,
+        "original_score": 1.0,
+        "prediction": "B",
+        "gold": "D",
+        "tool_calls": 2,
+        "summary_calls": 1,
+        "post_summary_tools": 1,
+        "issues": [
+          {
+            "round": 1,
+            "tool": "Point",
+            "parameters": {
+              "image": "img_1",
+              "description": "\"cart\""
+            },
+            "issue": "Point appears to identify 'a wooden bench in a grassy field' instead of the requested target.",
+            "forced_recheck_tool": "Crop"
+          }
+        ],
+        "blocked_repeated": 0,
+        "pruned_tokens": 252,
+        "before_tokens": 426
+      }
+    ]
+  },
+  "issue_counts": {
+    "Point: Point appears to identify 'center of the image' instead of the requested target. -> Crop": 20,
+    "Crop: Crop failed or returned an error. -> None": 35,
+    "AStarWithPixelCoordinate: AStarWithPixelCoordinate failed or returned an error. -> None": 6,
+    "Point: Point appears to identify 'top-left pixel of the gift box icon.' instead of the requested target. -> Crop": 1,
+    "Point: Point appears to identify 'top-left corner of the image' instead of the requested target. -> Crop": 5,
+    "Point: Point appears to identify 'bottom-right corner pixel' instead of the requested target. -> Crop": 1,
+    "Point: Point appears to identify 'center of the gift box' instead of the requested target. -> Crop": 1,
+    "Point: Point appears to identify 'elf at top center, gift box at bottom right.' instead of the requested ta -> Crop": 1,
+    "Point: Point appears to identify 'the character with the green hat is located at the center of the image.'  -> Crop": 1,
+    "Point: Point appears to identify 'top-left corner of the image.' instead of the requested target. -> Crop": 1,
+    "Point: Point failed or returned an error. -> None": 3,
+    "Point: Point appears to identify 'center of the man's face' instead of the requested target. -> Crop": 1,
+    "Point: Point appears to identify 'center of the american flag' instead of the requested target. -> Crop": 1,
+    "Point: Point appears to identify 'center of the crowd under the bridge' instead of the requested target. -> Crop": 1,
+    "Point: Point appears to identify 'a dark area in the center of the image' instead of the requested target. -> Crop": 1,
+    "Point: Point appears to identify 'center of the brown jacket' instead of the requested target. -> Crop": 1,
+    "OCR: OCR returned no readable text. -> Crop": 23,
+    "Point: Point appears to identify 'the rightmost pixel in the image, located at the edge of the black rectan -> Crop": 1,
+    "Point: Point appears to identify 'center of the skewers display' instead of the requested target. -> Crop": 1,
+    "Point: Point appears to identify 'center of the storefront glass facade' instead of the requested target. -> Crop": 1,
+    "Point: Point appears to identify 'the point is on a person walking on the path, likely the woman described. -> Crop": 1,
+    "Point: Point appears to identify 'a wooden bench in a grassy field' instead of the requested target. -> Crop": 1,
+    "Point: Point appears to identify 'center of the canal' instead of the requested target. -> Crop": 1,
+    "Point: Point appears to identify 'no man is visible in the image, so no point can be identified matching th -> Crop": 1,
+    "Point: Point appears to identify 'center of the stone bridge spanning the river' instead of the requested t -> Crop": 1,
+    "Point: Point appears to identify 'center of the image, near the water surface.' instead of the requested ta -> Crop": 1,
+    "Point: Point appears to identify 'center of the bicycle wheel' instead of the requested target. -> Crop": 1,
+    "Point: Point appears to identify 'center of the woman's face' instead of the requested target. -> Crop": 5,
+    "Point: Point appears to identify 'center of the woman's torso' instead of the requested target. -> Crop": 6,
+    "Point: Point appears to identify 'the point is on the woman's shoulder, indicating her presence in the imag -> Crop": 1,
+    "Point: Point appears to identify 'center of the image, as no specific description was provided.' instead of -> Crop": 1,
+    "Point: Point appears to identify 'center of the red shirt on the person' instead of the requested target. -> Crop": 5
+  }
+}

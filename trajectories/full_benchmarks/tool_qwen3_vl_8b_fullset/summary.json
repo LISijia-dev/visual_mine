@@ -1,0 +1,78 @@
+{
+  "vspo": {
+    "total": 1670,
+    "score": 0.3077844311377245,
+    "avg_tool_calls": 2.527544910179641,
+    "by_category": {
+      "navigation": 0.11777777777777777,
+      "verify": 0.5298701298701298
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_8b_fullset/vspo.jsonl"
+  },
+  "vsp": {
+    "total": 1100,
+    "score": 0.3290909090909091,
+    "avg_tool_calls": 2.769090909090909,
+    "by_category": {
+      "navigation": 0.18833333333333332,
+      "verify": 0.498
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_8b_fullset/vsp.jsonl"
+  },
+  "jigsaw_coco": {
+    "total": 1000,
+    "score": 0.607,
+    "avg_tool_calls": 3.811,
+    "by_category": {
+      "jigsaw": 0.607
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_8b_fullset/jigsaw_coco.jsonl"
+  },
+  "jigsaw_blink": {
+    "total": 150,
+    "score": 0.6733333333333333,
+    "avg_tool_calls": 3.6933333333333334,
+    "by_category": {
+      "jigsaw": 0.6733333333333333
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_8b_fullset/jigsaw_blink.jsonl"
+  },
+  "web_guichat": {
+    "total": 962,
+    "score": 0.004271594252580404,
+    "avg_tool_calls": 2.180873180873181,
+    "by_category": {
+      "anls": 0.004271594252580404
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_8b_fullset/web_guichat.jsonl"
+  },
+  "webquest": {
+    "total": 542,
+    "score": 0.005535055350553505,
+    "avg_tool_calls": 3.1937269372693726,
+    "by_category": {
+      "anls": 0.005535055350553505
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_8b_fullset/webquest.jsonl"
+  },
+  "vstar": {
+    "total": 191,
+    "score": 0.7853403141361257,
+    "avg_tool_calls": 2.261780104712042,
+    "by_category": {
+      "direct_attributes": 0.7565217391304347,
+      "relative_position": 0.8289473684210527
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_8b_fullset/vstar.jsonl"
+  },
+  "hrbench": {
+    "total": 800,
+    "score": 0.75875,
+    "avg_tool_calls": 2.7675,
+    "by_category": {
+      "cross": 0.665,
+      "single": 0.8525
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_8b_fullset/hrbench.jsonl"
+  }
+}

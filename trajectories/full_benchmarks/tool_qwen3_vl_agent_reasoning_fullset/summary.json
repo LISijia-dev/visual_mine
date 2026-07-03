@@ -1,0 +1,78 @@
+{
+  "vspo": {
+    "total": 1670,
+    "score": 0.27664670658682633,
+    "avg_tool_calls": 4.1437125748503,
+    "by_category": {
+      "navigation": 0.10777777777777778,
+      "verify": 0.474025974025974
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_fullset/vspo.jsonl"
+  },
+  "vsp": {
+    "total": 1100,
+    "score": 0.34,
+    "avg_tool_calls": 3.841818181818182,
+    "by_category": {
+      "navigation": 0.18666666666666668,
+      "verify": 0.524
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_fullset/vsp.jsonl"
+  },
+  "jigsaw_coco": {
+    "total": 1000,
+    "score": 0.579,
+    "avg_tool_calls": 3.564,
+    "by_category": {
+      "jigsaw": 0.579
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_fullset/jigsaw_coco.jsonl"
+  },
+  "jigsaw_blink": {
+    "total": 150,
+    "score": 0.6333333333333333,
+    "avg_tool_calls": 3.506666666666667,
+    "by_category": {
+      "jigsaw": 0.6333333333333333
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_fullset/jigsaw_blink.jsonl"
+  },
+  "web_guichat": {
+    "total": 962,
+    "score": 0.004794763036721709,
+    "avg_tool_calls": 0.9407484407484408,
+    "by_category": {
+      "anls": 0.004794763036721709
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_fullset/web_guichat.jsonl"
+  },
+  "webquest": {
+    "total": 542,
+    "score": 0.3671030281731389,
+    "avg_tool_calls": 1.5756457564575646,
+    "by_category": {
+      "anls": 0.3671030281731389
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_fullset/webquest.jsonl"
+  },
+  "vstar": {
+    "total": 191,
+    "score": 0.7853403141361257,
+    "avg_tool_calls": 1.5706806282722514,
+    "by_category": {
+      "direct_attributes": 0.7478260869565218,
+      "relative_position": 0.8421052631578947
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_fullset/vstar.jsonl"
+  },
+  "hrbench": {
+    "total": 800,
+    "score": 0.76875,
+    "avg_tool_calls": 1.6325,
+    "by_category": {
+      "cross": 0.685,
+      "single": 0.8525
+    },
+    "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_fullset/hrbench.jsonl"
+  }
+}

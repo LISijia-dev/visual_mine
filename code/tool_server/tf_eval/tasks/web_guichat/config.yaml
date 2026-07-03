@@ -1,0 +1,6 @@
+task_name: "web_guichat"
+dataset_path: AdaReasoner/AdaEval-Web_Guichat
+dataset_type: "unique"
+generation_config:
+  max_length: 8192
+

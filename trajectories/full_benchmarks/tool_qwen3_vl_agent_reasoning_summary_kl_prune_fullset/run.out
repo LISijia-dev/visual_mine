@@ -1,0 +1,189 @@
+2026-06-29 08:19:40 | INFO | base_offline_worker | Initialized offline worker: AStarWithPixelCoordinate
+2026-06-29 08:19:40 | INFO | base_offline_worker | Initialized offline worker: Draw2DPath
+2026-06-29 08:19:41 | INFO | base_offline_worker | Initialized offline worker: DetectBlackArea
+2026-06-29 08:19:41 | INFO | base_offline_worker | Initialized offline worker: InsertImage
+2026-06-29 08:19:41 | INFO | base_offline_worker | Initialized offline worker: GetWeather
+2026-06-29 08:19:41 | INFO | base_offline_worker | Initialized offline worker: GetStartPoint
+2026-06-29 08:19:41 | INFO | base_offline_worker | Initialized offline worker: GetEndPoint
+2026-06-29 08:19:41 | INFO | base_offline_worker | Initialized offline worker: GetObstacles
+2026-06-29 08:19:41 | INFO | base_offline_worker | Initialized offline worker: DrawDashLinePath
+2026-06-29 08:19:41 | INFO | base_offline_worker | Initialized offline worker: RotateImage
+2026-06-29 08:19:42 | INFO | tool_manager | Offline Tools: ['AStarWithPixelCoordinate', 'Draw2DPath', 'DetectBlackArea', 'InsertImage']
+2026-06-29 08:19:42 | INFO | tool_manager | controller_addr is None, using default from controller_addr_location
+2026-06-29 08:19:42 | ERROR | tool_manager | Failed to connect to controller: Invalid URL '/mnt/cephfs/home/sijia.li/environment/mtest/AdaReasoner/tool_server/tool_workers/tool_manager/../online_workers/controller_addr/controller_addr.json/list_models': No scheme supplied. Perhaps you meant https:///mnt/cephfs/home/sijia.li/environment/mtest/AdaReasoner/tool_server/tool_workers/tool_manager/../online_workers/controller_addr/controller_addr.json/list_models?
+2026-06-29 08:19:42 | INFO | stdout | available_tools ['AStarWithPixelCoordinate', 'Draw2DPath', 'DetectBlackArea', 'InsertImage']
+2026-06-29 08:19:42 | INFO | tool_manager | Not all required online tools are prepared successfully, missing: ['Point', 'OCR', 'Crop', 'summarize_the_task']
+2026-06-29 08:19:42 | INFO | tool_manager | ToolManager is initialized.
+Using the latest cached version of the dataset since hitsmy/AdaEval-VSPO couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-06-29 08:19:43 | WARNING | datasets.load | Using the latest cached version of the dataset since hitsmy/AdaEval-VSPO couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/hitsmy___ada_eval-vspo/default/0.0.0/f430fbc158596d42016dc01f4cd39be7fb099738 (last modified on Tue Jun 23 14:05:53 2026).
+2026-06-29 08:19:43 | WARNING | datasets.packaged_modules.cache.cache | Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/hitsmy___ada_eval-vspo/default/0.0.0/f430fbc158596d42016dc01f4cd39be7fb099738 (last modified on Tue Jun 23 14:05:53 2026).
+Using the latest cached version of the dataset since hitsmy/AdaEval-VSPO couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-06-29 08:19:51 | WARNING | datasets.load | Using the latest cached version of the dataset since hitsmy/AdaEval-VSPO couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/hitsmy___ada_eval-vspo/default/0.0.0/f430fbc158596d42016dc01f4cd39be7fb099738 (last modified on Tue Jun 23 14:05:53 2026).
+2026-06-29 08:19:51 | WARNING | datasets.packaged_modules.cache.cache | Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/hitsmy___ada_eval-vspo/default/0.0.0/f430fbc158596d42016dc01f4cd39be7fb099738 (last modified on Tue Jun 23 14:05:53 2026).
+2026-06-29 08:19:53 | INFO | stdout | {
+2026-06-29 08:19:53 | INFO | stdout |   "vspo": {
+2026-06-29 08:19:53 | INFO | stdout |     "total": 1670,
+2026-06-29 08:19:53 | INFO | stdout |     "score": 0.29101796407185626,
+2026-06-29 08:19:53 | INFO | stdout |     "avg_tool_calls": 2.076646706586826,
+2026-06-29 08:19:53 | INFO | stdout |     "avg_summary_tool_calls": 1.0389221556886228,
+2026-06-29 08:19:53 | INFO | stdout |     "summary_kl_pruning_enabled": true,
+2026-06-29 08:19:53 | INFO | stdout |     "avg_pruned_reasoning_tokens_est": 310.7245508982036,
+2026-06-29 08:19:53 | INFO | stdout |     "avg_reasoning_tokens_before_prune_est": 2904.694610778443,
+2026-06-29 08:19:53 | INFO | stdout |     "avg_pruned_reasoning_fraction_est": 0.10697322525583199,
+2026-06-29 08:19:53 | INFO | stdout |     "by_category": {
+2026-06-29 08:19:53 | INFO | stdout |       "navigation": 0.11444444444444445,
+2026-06-29 08:19:53 | INFO | stdout |       "verify": 0.4974025974025974
+2026-06-29 08:19:53 | INFO | stdout |     },
+2026-06-29 08:19:53 | INFO | stdout |     "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/vspo.jsonl"
+2026-06-29 08:19:53 | INFO | stdout |   }
+2026-06-29 08:19:53 | INFO | stdout | }
+Using the latest cached version of the dataset since hitsmy/AdaEval-VSP couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-06-29 08:19:54 | WARNING | datasets.load | Using the latest cached version of the dataset since hitsmy/AdaEval-VSP couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/hitsmy___ada_eval-vsp/default/0.0.0/e6921844092143844af30dc57bb7774499fc80e6 (last modified on Tue Jun 23 14:05:12 2026).
+2026-06-29 08:19:54 | WARNING | datasets.packaged_modules.cache.cache | Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/hitsmy___ada_eval-vsp/default/0.0.0/e6921844092143844af30dc57bb7774499fc80e6 (last modified on Tue Jun 23 14:05:12 2026).
+Using the latest cached version of the dataset since hitsmy/AdaEval-VSP couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-06-29 08:19:56 | WARNING | datasets.load | Using the latest cached version of the dataset since hitsmy/AdaEval-VSP couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/hitsmy___ada_eval-vsp/default/0.0.0/e6921844092143844af30dc57bb7774499fc80e6 (last modified on Tue Jun 23 14:05:12 2026).
+2026-06-29 08:19:56 | WARNING | datasets.packaged_modules.cache.cache | Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/hitsmy___ada_eval-vsp/default/0.0.0/e6921844092143844af30dc57bb7774499fc80e6 (last modified on Tue Jun 23 14:05:12 2026).
+2026-06-29 08:19:57 | INFO | stdout | {
+2026-06-29 08:19:57 | INFO | stdout |   "vsp": {
+2026-06-29 08:19:57 | INFO | stdout |     "total": 1100,
+2026-06-29 08:19:57 | INFO | stdout |     "score": 0.32545454545454544,
+2026-06-29 08:19:57 | INFO | stdout |     "avg_tool_calls": 2.060909090909091,
+2026-06-29 08:19:57 | INFO | stdout |     "avg_summary_tool_calls": 1.0709090909090908,
+2026-06-29 08:19:57 | INFO | stdout |     "summary_kl_pruning_enabled": true,
+2026-06-29 08:19:57 | INFO | stdout |     "avg_pruned_reasoning_tokens_est": 431.06,
+2026-06-29 08:19:57 | INFO | stdout |     "avg_reasoning_tokens_before_prune_est": 2758.2227272727273,
+2026-06-29 08:19:57 | INFO | stdout |     "avg_pruned_reasoning_fraction_est": 0.15628179542491955,
+2026-06-29 08:19:57 | INFO | stdout |     "by_category": {
+2026-06-29 08:19:57 | INFO | stdout |       "navigation": 0.19,
+2026-06-29 08:19:57 | INFO | stdout |       "verify": 0.488
+2026-06-29 08:19:57 | INFO | stdout |     },
+2026-06-29 08:19:57 | INFO | stdout |     "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/vsp.jsonl"
+2026-06-29 08:19:57 | INFO | stdout |   }
+2026-06-29 08:19:57 | INFO | stdout | }
+Using the latest cached version of the dataset since hitsmy/AdaEval-Jigsaw-COCO couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-06-29 08:19:58 | WARNING | datasets.load | Using the latest cached version of the dataset since hitsmy/AdaEval-Jigsaw-COCO couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/hitsmy___ada_eval-jigsaw-coco/default/0.0.0/30272a67390749a9e750dfc09aec14e3cf4c316b (last modified on Tue Jun 23 14:06:41 2026).
+2026-06-29 08:19:58 | WARNING | datasets.packaged_modules.cache.cache | Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/hitsmy___ada_eval-jigsaw-coco/default/0.0.0/30272a67390749a9e750dfc09aec14e3cf4c316b (last modified on Tue Jun 23 14:06:41 2026).
+2026-06-29 08:20:03 | INFO | stdout | {
+2026-06-29 08:20:03 | INFO | stdout |   "jigsaw_coco": {
+2026-06-29 08:20:03 | INFO | stdout |     "total": 1000,
+2026-06-29 08:20:03 | INFO | stdout |     "score": 0.468,
+2026-06-29 08:20:03 | INFO | stdout |     "avg_tool_calls": 3.861,
+2026-06-29 08:20:03 | INFO | stdout |     "avg_summary_tool_calls": 1.061,
+2026-06-29 08:20:03 | INFO | stdout |     "summary_kl_pruning_enabled": true,
+2026-06-29 08:20:03 | INFO | stdout |     "avg_pruned_reasoning_tokens_est": 240.554,
+2026-06-29 08:20:03 | INFO | stdout |     "avg_reasoning_tokens_before_prune_est": 1192.804,
+2026-06-29 08:20:03 | INFO | stdout |     "avg_pruned_reasoning_fraction_est": 0.201671020553251,
+2026-06-29 08:20:03 | INFO | stdout |     "by_category": {
+2026-06-29 08:20:03 | INFO | stdout |       "jigsaw": 0.468
+2026-06-29 08:20:03 | INFO | stdout |     },
+2026-06-29 08:20:03 | INFO | stdout |     "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/jigsaw_coco.jsonl"
+2026-06-29 08:20:03 | INFO | stdout |   }
+2026-06-29 08:20:03 | INFO | stdout | }
+Using the latest cached version of the dataset since BLINK-Benchmark/BLINK couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-06-29 08:20:04 | WARNING | datasets.load | Using the latest cached version of the dataset since BLINK-Benchmark/BLINK couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'Jigsaw' at /root/.cache/huggingface/datasets/BLINK-Benchmark___blink/Jigsaw/0.0.0/a3666eb249237ba3d5eca8db21176cc47967e040 (last modified on Tue Jun 23 12:05:06 2026).
+2026-06-29 08:20:04 | WARNING | datasets.packaged_modules.cache.cache | Found the latest cached dataset configuration 'Jigsaw' at /root/.cache/huggingface/datasets/BLINK-Benchmark___blink/Jigsaw/0.0.0/a3666eb249237ba3d5eca8db21176cc47967e040 (last modified on Tue Jun 23 12:05:06 2026).
+2026-06-29 08:20:04 | INFO | stdout | {
+2026-06-29 08:20:04 | INFO | stdout |   "jigsaw_blink": {
+2026-06-29 08:20:04 | INFO | stdout |     "total": 150,
+2026-06-29 08:20:04 | INFO | stdout |     "score": 0.58,
+2026-06-29 08:20:04 | INFO | stdout |     "avg_tool_calls": 3.7,
+2026-06-29 08:20:04 | INFO | stdout |     "avg_summary_tool_calls": 1.06,
+2026-06-29 08:20:04 | INFO | stdout |     "summary_kl_pruning_enabled": true,
+2026-06-29 08:20:04 | INFO | stdout |     "avg_pruned_reasoning_tokens_est": 290.36,
+2026-06-29 08:20:04 | INFO | stdout |     "avg_reasoning_tokens_before_prune_est": 1554.84,
+2026-06-29 08:20:04 | INFO | stdout |     "avg_pruned_reasoning_fraction_est": 0.1867459031154331,
+2026-06-29 08:20:04 | INFO | stdout |     "by_category": {
+2026-06-29 08:20:04 | INFO | stdout |       "jigsaw": 0.58
+2026-06-29 08:20:04 | INFO | stdout |     },
+2026-06-29 08:20:04 | INFO | stdout |     "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/jigsaw_blink.jsonl"
+2026-06-29 08:20:04 | INFO | stdout |   }
+2026-06-29 08:20:04 | INFO | stdout | }
+Using the latest cached version of the dataset since AdaReasoner/AdaEval-web_guichat couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-06-29 08:20:05 | WARNING | datasets.load | Using the latest cached version of the dataset since AdaReasoner/AdaEval-web_guichat couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/AdaReasoner___ada_eval-web_guichat/default/0.0.0/57d72e6052591a5ef39a606d081fe3208869593b (last modified on Tue Jun 23 14:07:31 2026).
+2026-06-29 08:20:05 | WARNING | datasets.packaged_modules.cache.cache | Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/AdaReasoner___ada_eval-web_guichat/default/0.0.0/57d72e6052591a5ef39a606d081fe3208869593b (last modified on Tue Jun 23 14:07:31 2026).
+2026-06-29 08:20:26 | INFO | stdout | {
+2026-06-29 08:20:26 | INFO | stdout |   "web_guichat": {
+2026-06-29 08:20:26 | INFO | stdout |     "total": 962,
+2026-06-29 08:20:26 | INFO | stdout |     "score": 0.0,
+2026-06-29 08:20:26 | INFO | stdout |     "avg_tool_calls": 0.3970893970893971,
+2026-06-29 08:20:26 | INFO | stdout |     "avg_summary_tool_calls": 1.021829521829522,
+2026-06-29 08:20:26 | INFO | stdout |     "summary_kl_pruning_enabled": true,
+2026-06-29 08:20:26 | INFO | stdout |     "avg_pruned_reasoning_tokens_est": 17.592515592515593,
+2026-06-29 08:20:26 | INFO | stdout |     "avg_reasoning_tokens_before_prune_est": 734.2422037422037,
+2026-06-29 08:20:26 | INFO | stdout |     "avg_pruned_reasoning_fraction_est": 0.02396009859260612,
+2026-06-29 08:20:26 | INFO | stdout |     "by_category": {
+2026-06-29 08:20:26 | INFO | stdout |       "anls": 0.0
+2026-06-29 08:20:26 | INFO | stdout |     },
+2026-06-29 08:20:26 | INFO | stdout |     "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/web_guichat.jsonl"
+2026-06-29 08:20:26 | INFO | stdout |   }
+2026-06-29 08:20:26 | INFO | stdout | }
+Using the latest cached version of the dataset since AdaReasoner/AdaEval-webquest couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-06-29 08:20:26 | WARNING | datasets.load | Using the latest cached version of the dataset since AdaReasoner/AdaEval-webquest couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/AdaReasoner___ada_eval-webquest/default/0.0.0/716fb4077c302c474766092c8ffc3284098c05fa (last modified on Tue Jun 23 14:08:11 2026).
+2026-06-29 08:20:26 | WARNING | datasets.packaged_modules.cache.cache | Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/AdaReasoner___ada_eval-webquest/default/0.0.0/716fb4077c302c474766092c8ffc3284098c05fa (last modified on Tue Jun 23 14:08:11 2026).
+2026-06-29 08:22:26 | INFO | stdout | [webquest] 542/542 score=0.0 tools=0 summaries=0 idx=280
+2026-06-29 08:22:26 | INFO | stdout | {
+2026-06-29 08:22:26 | INFO | stdout |   "webquest": {
+2026-06-29 08:22:26 | INFO | stdout |     "total": 542,
+2026-06-29 08:22:26 | INFO | stdout |     "score": 0.006918819188191882,
+2026-06-29 08:22:26 | INFO | stdout |     "avg_tool_calls": 0.6328413284132841,
+2026-06-29 08:22:26 | INFO | stdout |     "avg_summary_tool_calls": 1.0166051660516606,
+2026-06-29 08:22:26 | INFO | stdout |     "summary_kl_pruning_enabled": true,
+2026-06-29 08:22:26 | INFO | stdout |     "avg_pruned_reasoning_tokens_est": 17.874538745387454,
+2026-06-29 08:22:26 | INFO | stdout |     "avg_reasoning_tokens_before_prune_est": 578.9760147601476,
+2026-06-29 08:22:26 | INFO | stdout |     "avg_pruned_reasoning_fraction_est": 0.030872675706250696,
+2026-06-29 08:22:26 | INFO | stdout |     "by_category": {
+2026-06-29 08:22:26 | INFO | stdout |       "anls": 0.006918819188191882
+2026-06-29 08:22:26 | INFO | stdout |     },
+2026-06-29 08:22:26 | INFO | stdout |     "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/webquest.jsonl"
+2026-06-29 08:22:26 | INFO | stdout |   }
+2026-06-29 08:22:26 | INFO | stdout | }
+Using the latest cached version of the dataset since lmms-lab/vstar-bench couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-06-29 08:22:27 | WARNING | datasets.load | Using the latest cached version of the dataset since lmms-lab/vstar-bench couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/lmms-lab___vstar-bench/default/0.0.0/b44023b4dca749ed8a76b85eb576627d05a1c174 (last modified on Tue Jun 23 12:05:34 2026).
+2026-06-29 08:22:27 | WARNING | datasets.packaged_modules.cache.cache | Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/lmms-lab___vstar-bench/default/0.0.0/b44023b4dca749ed8a76b85eb576627d05a1c174 (last modified on Tue Jun 23 12:05:34 2026).
+2026-06-29 08:22:32 | INFO | stdout | {
+2026-06-29 08:22:32 | INFO | stdout |   "vstar": {
+2026-06-29 08:22:32 | INFO | stdout |     "total": 191,
+2026-06-29 08:22:32 | INFO | stdout |     "score": 0.31413612565445026,
+2026-06-29 08:22:32 | INFO | stdout |     "avg_tool_calls": 1.5078534031413613,
+2026-06-29 08:22:32 | INFO | stdout |     "avg_summary_tool_calls": 1.0104712041884816,
+2026-06-29 08:22:32 | INFO | stdout |     "summary_kl_pruning_enabled": true,
+2026-06-29 08:22:32 | INFO | stdout |     "avg_pruned_reasoning_tokens_est": 3.193717277486911,
+2026-06-29 08:22:32 | INFO | stdout |     "avg_reasoning_tokens_before_prune_est": 1014.7905759162304,
+2026-06-29 08:22:32 | INFO | stdout |     "avg_pruned_reasoning_fraction_est": 0.003147168837869212,
+2026-06-29 08:22:32 | INFO | stdout |     "by_category": {
+2026-06-29 08:22:32 | INFO | stdout |       "direct_attributes": 0.21739130434782608,
+2026-06-29 08:22:32 | INFO | stdout |       "relative_position": 0.4605263157894737
+2026-06-29 08:22:32 | INFO | stdout |     },
+2026-06-29 08:22:32 | INFO | stdout |     "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/vstar.jsonl"
+2026-06-29 08:22:32 | INFO | stdout |   }
+2026-06-29 08:22:32 | INFO | stdout | }
+Using the latest cached version of the dataset since DreamMr/HR-Bench couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-06-29 08:22:32 | WARNING | datasets.load | Using the latest cached version of the dataset since DreamMr/HR-Bench couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'hrbench_version_split' at /root/.cache/huggingface/datasets/DreamMr___hr-bench/hrbench_version_split/0.0.0/83b9013d6293b85dc507e87199ca52517536939c (last modified on Tue Jun 23 15:21:15 2026).
+2026-06-29 08:22:32 | WARNING | datasets.packaged_modules.cache.cache | Found the latest cached dataset configuration 'hrbench_version_split' at /root/.cache/huggingface/datasets/DreamMr___hr-bench/hrbench_version_split/0.0.0/83b9013d6293b85dc507e87199ca52517536939c (last modified on Tue Jun 23 15:21:15 2026).
+2026-06-29 08:23:23 | INFO | stdout | {
+2026-06-29 08:23:23 | INFO | stdout |   "hrbench": {
+2026-06-29 08:23:23 | INFO | stdout |     "total": 800,
+2026-06-29 08:23:23 | INFO | stdout |     "score": 0.3125,
+2026-06-29 08:23:23 | INFO | stdout |     "avg_tool_calls": 1.65,
+2026-06-29 08:23:23 | INFO | stdout |     "avg_summary_tool_calls": 1.04125,
+2026-06-29 08:23:23 | INFO | stdout |     "summary_kl_pruning_enabled": true,
+2026-06-29 08:23:23 | INFO | stdout |     "avg_pruned_reasoning_tokens_est": 13.94375,
+2026-06-29 08:23:23 | INFO | stdout |     "avg_reasoning_tokens_before_prune_est": 759.66875,
+2026-06-29 08:23:23 | INFO | stdout |     "avg_pruned_reasoning_fraction_est": 0.01835503961430558,
+2026-06-29 08:23:23 | INFO | stdout |     "by_category": {
+2026-06-29 08:23:23 | INFO | stdout |       "cross": 0.2125,
+2026-06-29 08:23:23 | INFO | stdout |       "single": 0.4125
+2026-06-29 08:23:23 | INFO | stdout |     },
+2026-06-29 08:23:23 | INFO | stdout |     "raw_path": "scripts/logs/tool_qwen3_vl_agent_reasoning_summary_kl_prune_fullset/hrbench.jsonl"
+2026-06-29 08:23:23 | INFO | stdout |   }
+2026-06-29 08:23:23 | INFO | stdout | }
